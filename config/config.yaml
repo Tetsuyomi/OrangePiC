@@ -1,0 +1,28 @@
+camera:
+  max_index: 3
+  backend: dshow
+
+models:
+  classifier_path: models/model.tflite
+  detector_path: models/best_int8.tflite
+  classify_threshold: 0.5
+  detect_conf: 0.2
+  detect_iou: 0.45
+  detect_imgsz: 640
+
+motor:
+  dir_pin: 10
+  pul_pin: 13
+  pulse_delay_ms: 1.0
+  steps_per_action: 1000
+
+transfer:
+  ssh_host: 192.168.1.125
+  ssh_username: orangepi
+  remote_file_path: /mnt/d/PythonProject/project_tomato/data/screenshot.jpg
+  local_screenshot_path: /home/orangepi/OrangePi/screenshot.jpg
+
+distance:
+  enabled: false
+  focal_length_px: 900.0
+  tomato_diameter_cm: 6.5
